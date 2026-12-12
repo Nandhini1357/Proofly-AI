@@ -1,0 +1,6 @@
+{
+  "name": "Proofly",
+  "description": "AI-powered digital warranty, invoice vault, maintenance tracker, and product lifecycle manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
